@@ -1,0 +1,8 @@
+python-dotenv
+ipykernel
+ipywidgets
+requests
+openai
+groq
+jupyter-dash
+jupyterlab
